@@ -1,0 +1,22 @@
+# Maven
+target/
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Node
+node_modules/
+dist/
+build/
+.env
+.DS_Store
+
+# Logs
+*.log
